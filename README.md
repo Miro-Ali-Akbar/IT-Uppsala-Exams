@@ -8,4 +8,4 @@ The collection consists of two parts:
 If you have additional exams, solutions, or suggest changes; feel free to submit a pull request.
 
 ## License
-This collection is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0). You are free to use and share the exams as long as you do not make money from them: no selling, no paid access and no other commercial use. See [LICENSE](LICENSE).
+This collection is licensed under [Creative Commons Attribution-NonCommercial 4.0 International](https://creativecommons.org/licenses/by-nc/4.0/) (CC BY-NC 4.0). You are free to use and share the exams as long as you do not make money from them: no selling, no paid access and no other commercial use. See [LICENSE](LICENSE). If you want to use anything here commercially, ask first by opening an issue in this repository; without written permission commercial use is not allowed.
